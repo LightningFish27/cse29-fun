@@ -1,7 +1,36 @@
 > Maybe the real Systems Programming was the friends we made along the way.
 # Gavin Williams
+## CSE-029 Student
 :3 created this for my cse29 course. I wonder if gh pages supports inline html in markdown files.
 
 <span style="color: red;">This text is red</span>
 
 Depending on what that looks like, maybe!
+
+Looks like that _didn't_ work. Unfortunate. **Grrr**... _transforms into werewolf_ I'll show them...
+
+![Image](https://static.wikia.nocookie.net/thedarkness/images/5/58/Werewolf_Howl.jpg/revision/latest?cb=20180223005530)
+
+[How I did this](https://commonmark.org/help/)
+Favorite flavors / ingredients / foods:
+* chipotle aioli
+* grilled chicken
+* bread?
+---
+1. This is the number 1
+2. This is the number 2!
+
+...
+
+6. I'm so scared
+7. _rubs belly_
+
+8\.
+
+10\.
+
+I love `monospace` fonts.
+```
+Especially when they cover multiple lines,
+like this!
+```
