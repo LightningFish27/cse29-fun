@@ -18,8 +18,11 @@ Favorite flavors / ingredients / foods:
 * grilled chicken
 * bread?
 ---
-1. This is the number 1
-2. This is the number 2!
+(Had to escape all these to do my joke BUT I do know how to do them... just needed to use a \ so it wouldn't renumber them.)
+
+1\. This is the number 1
+
+2\. This is the number 2!
 
 ...
 
