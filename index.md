@@ -34,3 +34,4 @@ I love `monospace` fonts.
 Especially when they cover multiple lines,
 like this!
 ```
+You can even go to [This](https://lightningfish27.github.io/cse29-fun/newfile.md) secret page, but please don't!
