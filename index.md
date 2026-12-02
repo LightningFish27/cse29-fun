@@ -1,4 +1,5 @@
 > Maybe the real Systems Programming was the friends we made along the way.
+
 # Gavin Williams
 ## CSE-029 Student
 :3 created this for my cse29 course. I wonder if gh pages supports inline html in markdown files.
@@ -22,8 +23,9 @@ Favorite flavors / ingredients / foods:
 
 ...
 
-6. I'm so scared
-7. _rubs belly_
+6\. I'm so scared
+
+7\. _rubs belly_
 
 8\.
 
