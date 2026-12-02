@@ -10,7 +10,7 @@ Depending on what that looks like, maybe!
 
 Looks like that _didn't_ work. And yet, it _does_ work on the actual page, just not my preview! Unfortunate. **Grrr**... _transforms into werewolf_ I'll show them...
 
-![Image](https://static.wikia.nocookie.net/thedarkness/images/5/58/Werewolf_Howl.jpg/revision/latest?cb=20180223005530)
+![Image](werewolf.webp)
 
 [How I did this](https://commonmark.org/help/)
 Favorite flavors / ingredients / foods:
