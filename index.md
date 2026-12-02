@@ -8,7 +8,7 @@
 
 Depending on what that looks like, maybe!
 
-Looks like that _didn't_ work. Unfortunate. **Grrr**... _transforms into werewolf_ I'll show them...
+Looks like that _didn't_ work. And yet, it _does_ work on the actual page, just not my preview! Unfortunate. **Grrr**... _transforms into werewolf_ I'll show them...
 
 ![Image](https://static.wikia.nocookie.net/thedarkness/images/5/58/Werewolf_Howl.jpg/revision/latest?cb=20180223005530)
 
@@ -36,4 +36,4 @@ I love `monospace` fonts.
 Especially when they cover multiple lines,
 like this!
 ```
-You can even go to [This](https://lightningfish27.github.io/cse29-fun/newfile.md) secret page, but please don't!
+You can even go to [This](https://lightningfish27.github.io/cse29-fun/newfile) secret page, but please don't!
